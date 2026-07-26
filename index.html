@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bhambatha Autos — Find Your Next Car</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+  <div class="nav">
+    <a href="#home" class="brand">
+      <span class="brand-badge">
+        <svg viewBox="0 0 24 24" fill="none"><path d="M3 13l1.5-4.5A2 2 0 0 1 6.4 7h11.2a2 2 0 0 1 1.9 1.5L21 13" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><rect x="2.5" y="13" width="19" height="5.5" rx="1.8" stroke="#fff" stroke-width="1.8"/><circle cx="7" cy="18.7" r="1.6" fill="#fff"/><circle cx="17" cy="18.7" r="1.6" fill="#fff"/></svg>
+      </span>
+      <span>Bhambatha Autos<small>Cars you can trust</small></span>
+    </a>
+    <nav class="nav-links">
+      <a href="#cars">Browse Cars</a>
+      <a href="#about">About Us</a>
+      <a href="#why">Why Us</a>
+      <a href="#testimonials">Reviews</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="#contact" class="btn btn-red" style="padding:12px 22px; font-size:14.5px;">Contact Us</a>
+      <button class="burger" id="burgerBtn" aria-label="Open menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-drawer" id="mobileDrawer">
+  <div class="mobile-drawer-panel">
+    <button class="mobile-drawer-close" id="drawerClose" aria-label="Close menu">&times;</button>
+    <a href="#cars">Browse Cars</a>
+    <a href="#about">About Us</a>
+    <a href="#why">Why Us</a>
+    <a href="#testimonials">Reviews</a>
+    <a href="#contact">Contact</a>
+  </div>
+</div>
+
+<!-- HERO -->
+<section id="home" class="hero" style="padding-bottom:0;">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <div class="eyebrow"><span class="dot"></span>Johannesburg's friendly car dealership</div>
+        <h1>Find a car you'll <em>actually</em> love driving.</h1>
+        <p class="hero-sub">At Bhambatha Autos, we make buying a car simple, honest and pressure-free. Browse our hand-checked vehicles, ask us anything, and drive away happy.</p>
+        <div class="hero-ctas">
+          <a href="#cars" class="btn btn-red">Browse Cars</a>
+          <a href="#contact" class="btn btn-outline-blue" style="border:2px solid var(--gray-light);">Contact Us</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>500+</strong><span>Cars sold happily</span></div>
+          <div><strong>4.8/5</strong><span>Average customer rating</span></div>
+          <div><strong>12 yrs</strong><span>Serving our community</span></div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <div class="hero-card">
+          <span class="hero-badge-float">Featured this week</span>
+          <svg class="hero-car-illustration" viewBox="0 0 480 300" xmlns="http://www.w3.org/2000/svg">
+            <rect width="480" height="300" fill="var(--blue-pale)" rx="20"/>
+            <ellipse cx="240" cy="230" rx="170" ry="16" fill="#d7e6f5"/>
+            <path d="M70 190 C80 140 130 120 170 118 L300 118 C345 118 375 140 400 178 L410 190 L410 205 C410 212 404 218 397 218 L83 218 C76 218 70 212 70 205 Z" fill="var(--blue-deep)"/>
+            <path d="M170 118 C190 95 220 88 250 88 L280 88 C305 88 320 100 335 118 Z" fill="var(--blue-deep)"/>
+            <path d="M182 116 C198 100 218 94 244 94 L272 94 C288 94 300 102 310 116 Z" fill="#cfe3f6"/>
+            <circle cx="150" cy="220" r="30" fill="#0e2c4d"/>
+            <circle cx="150" cy="220" r="13" fill="#cfd9e6"/>
+            <circle cx="345" cy="220" r="30" fill="#0e2c4d"/>
+            <circle cx="345" cy="220" r="13" fill="#cfd9e6"/>
+            <rect x="88" y="160" width="46" height="18" rx="6" fill="#ffd166"/>
+            <rect x="360" y="160" width="30" height="14" rx="6" fill="var(--red)"/>
+          </svg>
+          <span class="hero-price-float"><span>Starting from</span><strong>R 189 900</strong></span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SEARCH PANEL -->
+<div class="wrap">
+  <div class="search-panel">
+    <div class="search-title">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><circle cx="11" cy="11" r="7" stroke="#fff" stroke-width="2"/><path d="M21 21l-4.3-4.3" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg>
+      Find your perfect match
+    </div>
+    <div class="search-grid">
+      <div class="field">
+        <label for="f-make">Make</label>
+        <select id="f-make">
+          <option value="">Any make</option>
+          <option>Toyota</option>
+          <option>Volkswagen</option>
+          <option>Ford</option>
+          <option>Hyundai</option>
+          <option>BMW</option>
+          <option>Suzuki</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="f-type">Vehicle type</label>
+        <select id="f-type">
+          <option value="">Any type</option>
+          <option>Sedan</option>
+          <option>SUV</option>
+          <option>Hatchback</option>
+          <option>Bakkie</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="f-year">Year</label>
+        <select id="f-year">
+          <option value="">Any year</option>
+          <option>2024 &amp; newer</option>
+          <option>2021 – 2023</option>
+          <option>2018 – 2020</option>
+          <option>2017 &amp; older</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="f-price">Price range</label>
+        <select id="f-price">
+          <option value="">Any price</option>
+          <option>Under R150,000</option>
+          <option>R150,000 – R250,000</option>
+          <option>R250,000 – R400,000</option>
+          <option>R400,000+</option>
+        </select>
+      </div>
+      <button class="btn btn-red" id="searchBtn">Search Cars</button>
+    </div>
+  </div>
+</div>
+
+<!-- FEATURED CARS -->
+<section id="cars">
+  <div class="wrap">
+    <div class="section-head center">
+      <div class="eyebrow" style="justify-content:center;"><span class="dot"></span>Fresh on the lot</div>
+      <h2>Featured cars this week</h2>
+      <p>Every vehicle is inspected, road-tested and priced fairly — no surprises, just honest cars.</p>
+    </div>
+    <div class="cars-grid">
+
+      <div class="car-card">
+        <div class="car-media">
+          <span class="car-tag">Low mileage</span>
+          <svg viewBox="0 0 400 200"><rect width="400" height="200" fill="none"/><path d="M40 130 C48 95 85 80 115 79 L260 79 C295 79 318 95 340 122 L347 130 L347 142 C347 147 343 151 338 151 L49 151 C44 151 40 147 40 142 Z" fill="#123c6b"/><path d="M115 79 C128 62 150 56 172 56 L200 56 C218 56 230 64 242 79 Z" fill="#123c6b"/><path d="M124 77 C136 65 152 60 172 60 L196 60 C210 60 220 66 228 77Z" fill="#dceaf9"/><circle cx="115" cy="151" r="22" fill="#0e2c4d"/><circle cx="115" cy="151" r="9" fill="#cfd9e6"/><circle cx="272" cy="151" r="22" fill="#0e2c4d"/><circle cx="272" cy="151" r="9" fill="#cfd9e6"/></svg>
+        </div>
+        <div class="car-body">
+          <h3>Toyota Corolla Cross</h3>
+          <div class="car-meta">
+            <span>📅 2022</span>
+            <span>🛣️ 38,200 km</span>
+            <span>⚙️ Automatic</span>
+          </div>
+          <div class="car-price-row">
+            <div class="car-price"><span>Price</span>R 329,900</div>
+            <a href="#contact" class="btn-view">View Details</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="car-card">
+        <div class="car-media">
+          <span class="car-tag">Great value</span>
+          <svg viewBox="0 0 400 200"><path d="M40 135 C50 105 80 92 108 92 L292 92 C318 92 335 108 348 132 L352 137 L352 148 C352 153 348 157 343 157 L46 157 C41 157 37 153 37 148 Z" fill="#1e5fa8"/><path d="M108 92 C120 74 140 68 162 68 L232 68 C250 68 262 76 274 92 Z" fill="#1e5fa8"/><path d="M118 90 C128 78 144 73 163 73 L226 73 C240 73 250 79 258 90Z" fill="#dceaf9"/><circle cx="120" cy="157" r="21" fill="#0e2c4d"/><circle cx="120" cy="157" r="8.5" fill="#cfd9e6"/><circle cx="272" cy="157" r="21" fill="#0e2c4d"/><circle cx="272" cy="157" r="8.5" fill="#cfd9e6"/></svg>
+        </div>
+        <div class="car-body">
+          <h3>Volkswagen Polo Vivo</h3>
+          <div class="car-meta">
+            <span>📅 2021</span>
+            <span>🛣️ 51,000 km</span>
+            <span>⚙️ Manual</span>
+          </div>
+          <div class="car-price-row">
+            <div class="car-price"><span>Price</span>R 189,500</div>
+            <a href="#contact" class="btn-view">View Details</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="car-card">
+        <div class="car-media">
+          <span class="car-tag">Family favourite</span>
+          <svg viewBox="0 0 400 200"><path d="M32 132 C42 90 88 74 122 73 L280 73 C312 73 332 92 352 120 L360 132 L360 146 C360 151 356 155 351 155 L38 155 C33 155 29 151 29 146 Z" fill="#123c6b"/><path d="M122 73 C136 52 162 44 188 44 L222 44 C244 44 258 54 272 73 Z" fill="#123c6b"/><path d="M133 71 C144 56 164 50 188 50 L216 50 C232 50 244 57 254 71Z" fill="#dceaf9"/><circle cx="118" cy="155" r="24" fill="#0e2c4d"/><circle cx="118" cy="155" r="9.5" fill="#cfd9e6"/><circle cx="285" cy="155" r="24" fill="#0e2c4d"/><circle cx="285" cy="155" r="9.5" fill="#cfd9e6"/></svg>
+        </div>
+        <div class="car-body">
+          <h3>Ford EcoSport</h3>
+          <div class="car-meta">
+            <span>📅 2020</span>
+            <span>🛣️ 64,800 km</span>
+            <span>⚙️ Automatic</span>
+          </div>
+          <div class="car-price-row">
+            <div class="car-price"><span>Price</span>R 249,900</div>
+            <a href="#contact" class="btn-view">View Details</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="car-card">
+        <div class="car-media">
+          <span class="car-tag">City runabout</span>
+          <svg viewBox="0 0 400 200"><path d="M46 138 C54 112 82 100 106 100 L280 100 C302 100 316 114 328 134 L332 138 L332 148 C332 153 328 157 323 157 L52 157 C47 157 43 153 43 148 Z" fill="#1e5fa8"/><path d="M106 100 C116 86 132 80 150 80 L212 80 C228 80 238 87 248 100 Z" fill="#1e5fa8"/><path d="M114 98 C122 88 136 84 150 84 L208 84 C220 84 228 89 235 98Z" fill="#dceaf9"/><circle cx="118" cy="157" r="20" fill="#0e2c4d"/><circle cx="118" cy="157" r="8" fill="#cfd9e6"/><circle cx="258" cy="157" r="20" fill="#0e2c4d"/><circle cx="258" cy="157" r="8" fill="#cfd9e6"/></svg>
+        </div>
+        <div class="car-body">
+          <h3>Suzuki Swift</h3>
+          <div class="car-meta">
+            <span>📅 2023</span>
+            <span>🛣️ 21,500 km</span>
+            <span>⚙️ Manual</span>
+          </div>
+          <div class="car-price-row">
+            <div class="car-price"><span>Price</span>R 219,000</div>
+            <a href="#contact" class="btn-view">View Details</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="car-card">
+        <div class="car-media">
+          <span class="car-tag">Tough &amp; reliable</span>
+          <svg viewBox="0 0 400 200"><path d="M30 140 L30 110 C30 100 38 92 48 92 L150 92 C160 92 168 96 174 104 L196 130 L340 130 C352 130 362 140 362 152 L362 158 L28 158 L28 140Z" fill="#123c6b"/><rect x="150" y="92" width="46" height="38" fill="#dceaf9" rx="4"/><circle cx="100" cy="158" r="24" fill="#0e2c4d"/><circle cx="100" cy="158" r="9.5" fill="#cfd9e6"/><circle cx="300" cy="158" r="24" fill="#0e2c4d"/><circle cx="300" cy="158" r="9.5" fill="#cfd9e6"/></svg>
+        </div>
+        <div class="car-body">
+          <h3>Toyota Hilux 2.4 GD-6</h3>
+          <div class="car-meta">
+            <span>📅 2019</span>
+            <span>🛣️ 89,300 km</span>
+            <span>⚙️ Manual</span>
+          </div>
+          <div class="car-price-row">
+            <div class="car-price"><span>Price</span>R 389,900</div>
+            <a href="#contact" class="btn-view">View Details</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="car-card">
+        <div class="car-media">
+          <span class="car-tag">Premium feel</span>
+          <svg viewBox="0 0 400 200"><path d="M40 134 C50 100 90 86 118 85 L272 85 C300 85 320 102 340 128 L346 134 L346 148 C346 153 342 157 337 157 L47 157 C42 157 38 153 38 148 Z" fill="#1e5fa8"/><path d="M118 85 C130 66 152 58 176 58 L214 58 C234 58 246 66 258 85 Z" fill="#1e5fa8"/><path d="M128 83 C138 70 156 64 176 64 L212 64 C226 64 236 70 244 83Z" fill="#dceaf9"/><circle cx="120" cy="157" r="23" fill="#0e2c4d"/><circle cx="120" cy="157" r="9" fill="#cfd9e6"/><circle cx="278" cy="157" r="23" fill="#0e2c4d"/><circle cx="278" cy="157" r="9" fill="#cfd9e6"/></svg>
+        </div>
+        <div class="car-body">
+          <h3>Hyundai Tucson</h3>
+          <div class="car-meta">
+            <span>📅 2022</span>
+            <span>🛣️ 29,700 km</span>
+            <span>⚙️ Automatic</span>
+          </div>
+          <div class="car-price-row">
+            <div class="car-price"><span>Price</span>R 419,500</div>
+            <a href="#contact" class="btn-view">View Details</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+    <div class="featured-more">
+      <a href="#contact" class="btn btn-blue">See Full Inventory</a>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" style="background:var(--blue-pale-2);">
+  <div class="wrap">
+    <div class="about-grid">
+      <div class="about-art">
+        <svg viewBox="0 0 420 320" width="100%">
+          <rect width="420" height="320" rx="20" fill="#0d3054"/>
+          <path d="M50 220 C60 175 105 155 140 154 L300 154 C335 154 358 175 382 208 L390 220 L390 236 C390 242 385 247 379 247 L59 247 C53 247 48 242 48 236 Z" fill="#1e5fa8"/>
+          <path d="M140 154 C158 128 190 118 222 118 L262 118 C288 118 304 130 320 154 Z" fill="#1e5fa8"/>
+          <path d="M153 152 C168 132 194 124 222 124 L256 124 C276 124 290 133 302 152Z" fill="#cfe3f6"/>
+          <circle cx="130" cy="247" r="30" fill="#08213c"/>
+          <circle cx="130" cy="247" r="12" fill="#cfd9e6"/>
+          <circle cx="340" cy="247" r="30" fill="#08213c"/>
+          <circle cx="340" cy="247" r="12" fill="#cfd9e6"/>
+          <rect x="160" y="182" width="50" height="20" rx="6" fill="#ffd166"/>
+        </svg>
+        <div class="about-badge">
+          <strong>12+</strong>
+          <span>Years in the community</span>
+        </div>
+      </div>
+      <div>
+        <div class="eyebrow"><span class="dot"></span>About Bhambatha Autos</div>
+        <h2 style="font-size:32px; color:var(--blue-deep);">Helping South Africans find cars they can rely on.</h2>
+        <p>Bhambatha Autos started with one simple idea: buying a car should feel exciting, not stressful. We hand-pick every vehicle on our lot, check it thoroughly, and are upfront about its history and condition — so you always know exactly what you're getting.</p>
+        <p>Whether it's your first car or your fifth, our team takes the time to understand what you need and helps you find a reliable vehicle that fits your budget and your life.</p>
+        <ul class="about-list">
+          <li><span class="tick">✓</span> Every vehicle inspected before it's listed</li>
+          <li><span class="tick">✓</span> Honest, no-pressure advice from real people</li>
+          <li><span class="tick">✓</span> Support with finance and paperwork</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY CHOOSE US -->
+<section id="why" class="why-section">
+  <div class="wrap">
+    <div class="section-head center">
+      <div class="eyebrow" style="justify-content:center;"><span class="dot"></span>Why choose us</div>
+      <h2>Buying a car, made simple</h2>
+      <p>We keep things straightforward, friendly and fair — from browsing to driving away.</p>
+    </div>
+    <div class="why-grid">
+      <div class="why-card">
+        <div class="why-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3l2.5 5.2 5.7.8-4.1 4 1 5.7L12 16.9l-5.1 2.8 1-5.7-4.1-4 5.7-.8L12 3z" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"/></svg></div>
+        <h4>Quality vehicles</h4>
+        <p>Every car passes a thorough multi-point inspection before it reaches our lot.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M12 21c4-2.4 7-6 7-10.5V6l-7-3-7 3v4.5C5 15 8 18.6 12 21z" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"/><path d="M9 11.5l2 2 4-4.2" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <h4>Friendly service</h4>
+        <p>No pushy sales tactics — just genuine people happy to help you choose well.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M4 12h16M4 12l4-4M4 12l4 4" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 6h5v5" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <h4>Transparent pricing</h4>
+        <p>The price you see is the price you pay — full history and condition disclosed upfront.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M3 10h18M5 6h14a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2z" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"/><path d="M7 15h4" stroke="#fff" stroke-width="1.6" stroke-linecap="round"/></svg></div>
+        <h4>Easy finance &amp; enquiries</h4>
+        <p>Get pre-approved and ask questions quickly — we make the process painless.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section id="testimonials" class="testi-section">
+  <div class="wrap">
+    <div class="section-head center">
+      <div class="eyebrow" style="justify-content:center; color:#ffd166;"><span class="dot" style="background:var(--red);"></span>Customer stories</div>
+      <h2>What our customers say</h2>
+      <p>Real feedback from real people who found their car with us.</p>
+    </div>
+    <div class="testi-grid">
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p>"I was nervous about buying my first car, but the team explained everything clearly and never pushed me. Still driving my Polo two years later with zero issues."</p>
+        <div class="testi-person">
+          <div class="testi-avatar">N</div>
+          <div><strong>Nomvula K.</strong><span>Johannesburg</span></div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p>"Transparent about the car's history from the start, which made it an easy decision. The finance process was sorted out in under a day."</p>
+        <div class="testi-person">
+          <div class="testi-avatar">T</div>
+          <div><strong>Thabo M.</strong><span>Pretoria</span></div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p>"Friendly from the first phone call to picking up the keys. They found me a Hilux within my budget and handled all the paperwork."</p>
+        <div class="testi-person">
+          <div class="testi-avatar">R</div>
+          <div><strong>Riaan P.</strong><span>Randburg</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="wrap">
+    <div class="section-head center">
+      <div class="eyebrow" style="justify-content:center;"><span class="dot"></span>Get in touch</div>
+      <h2>Let's find your next car together</h2>
+      <p>Have a question about a vehicle, finance, or just want some advice? We're here to help.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-info-card">
+        <div class="info-row">
+          <div class="info-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M4 5h4l2 5-2.5 1.5a11 11 0 0 0 5 5L14 14l5 2v4a2 2 0 0 1-2 2C9.4 22 2 14.6 2 7a2 2 0 0 1 2-2z" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"/></svg></div>
+          <div><h4>Call us</h4><p>011 555 0192<br>082 345 6789</p></div>
+        </div>
+        <div class="info-row">
+          <div class="info-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M3 6h18v12H3z" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"/><path d="M3 7l9 6 9-6" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"/></svg></div>
+          <div><h4>Email us</h4><p>hello@bhambathaautos.co.za</p></div>
+        </div>
+        <div class="info-row">
+          <div class="info-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"/><circle cx="12" cy="9.5" r="2.4" stroke="#fff" stroke-width="1.6"/></svg></div>
+          <div><h4>Visit us</h4><p>142 Voortrekker Road, Johannesburg, 2001</p></div>
+        </div>
+        <div class="info-row">
+          <div class="info-icon"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="#fff" stroke-width="1.6"/><path d="M12 7v5l3.5 2" stroke="#fff" stroke-width="1.6" stroke-linecap="round"/></svg></div>
+          <div><h4>Business hours</h4><p>Mon – Fri: 8:00 – 17:30<br>Saturday: 8:30 – 14:00 · Sunday: Closed</p></div>
+        </div>
+        <div class="map-placeholder">📍 Map placeholder — embed Google Maps here</div>
+      </div>
+
+      <div class="contact-form">
+        <h3 style="font-size:20px; margin-bottom:6px;">Send us an enquiry</h3>
+        <p style="margin-bottom:22px;">Tell us what you're looking for and we'll get back to you within one business day.</p>
+        <form id="enquiryForm">
+          <div class="form-row">
+            <div class="field-input">
+              <label for="name">Full name</label>
+              <input type="text" id="name" placeholder="Your name" required>
+            </div>
+            <div class="field-input">
+              <label for="phone">Phone number</label>
+              <input type="tel" id="phone" placeholder="082 000 0000" required>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="field-input">
+              <label for="email">Email address</label>
+              <input type="email" id="email" placeholder="you@email.com" required>
+            </div>
+            <div class="field-input">
+              <label for="interest">Interested in</label>
+              <select id="interest">
+                <option>Buying a car</option>
+                <option>Trading in my car</option>
+                <option>Finance options</option>
+                <option>General question</option>
+              </select>
+            </div>
+          </div>
+          <div class="field-input">
+            <label for="message">Message</label>
+            <textarea id="message" placeholder="Tell us which car you're interested in, or what you're looking for..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-red" style="width:100%;">Send Enquiry</button>
+          <p class="form-note" style="margin-top:12px;">We'll never share your details with anyone else.</p>
+          <div class="form-success" id="formSuccess">✅ Thanks! Your enquiry has been sent — we'll be in touch soon.</div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="brand" style="color:#fff; margin-bottom:14px;">
+          <span class="brand-badge" style="background:var(--red);">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M3 13l1.5-4.5A2 2 0 0 1 6.4 7h11.2a2 2 0 0 1 1.9 1.5L21 13" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><rect x="2.5" y="13" width="19" height="5.5" rx="1.8" stroke="#fff" stroke-width="1.8"/><circle cx="7" cy="18.7" r="1.6" fill="#fff"/><circle cx="17" cy="18.7" r="1.6" fill="#fff"/></svg>
+          </span>
+          <span>Bhambatha Autos</span>
+        </a>
+        <p>Friendly, honest car buying for Johannesburg and beyond. Quality vehicles, transparent pricing, real people.</p>
+        <div class="social-row">
+          <a href="#" class="social-icon" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="none"><path d="M14 9h3V6h-3c-1.7 0-3 1.3-3 3v2H9v3h2v6h3v-6h2.5l.5-3H14V9z" fill="#fff"/></svg></a>
+          <a href="#" class="social-icon" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="5" stroke="#fff" stroke-width="1.6"/><circle cx="12" cy="12" r="4" stroke="#fff" stroke-width="1.6"/><circle cx="17.2" cy="6.8" r="1" fill="#fff"/></svg></a>
+          <a href="#" class="social-icon" aria-label="X"><svg viewBox="0 0 24 24" fill="none"><path d="M5 5l14 14M19 5L5 19" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/></svg></a>
+          <a href="#" class="social-icon" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="none"><path d="M6 18l-1 3 3-1a8 8 0 1 0-2-2z" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"/></svg></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#cars">Browse Cars</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#why">Why Choose Us</a></li>
+          <li><a href="#testimonials">Testimonials</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Vehicle Types</h4>
+        <ul>
+          <li><a href="#cars">Sedans</a></li>
+          <li><a href="#cars">SUVs</a></li>
+          <li><a href="#cars">Hatchbacks</a></li>
+          <li><a href="#cars">Bakkies</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li>011 555 0192</li>
+          <li>hello@bhambathaautos.co.za</li>
+          <li>142 Voortrekker Road,<br>Johannesburg, 2001</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Bhambatha Autos. All rights reserved.</span>
+      <span>Built with care for car lovers.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
