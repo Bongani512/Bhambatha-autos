@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Bhambatha Autos logo</title>
+  <desc id="desc">A friendly blue car emblem and Bhambatha Autos wordmark with a red accent.</desc>
+  <rect width="1200" height="360" rx="40" fill="#ffffff"/>
+  <g transform="translate(58 58)">
+    <rect width="244" height="244" rx="58" fill="#123f78"/>
+    <text x="48" y="174" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="119" font-weight="900" letter-spacing="-20">BB</text>
+    <path d="M61 202h122" stroke="#ec342b" stroke-width="10" stroke-linecap="round"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="345" y="163" fill="#123f78" font-size="77" font-weight="800" letter-spacing="-2">Bhambatha</text>
+    <text x="349" y="238" fill="#ec342b" font-size="63" font-weight="800" letter-spacing="7">AUTOS</text>
+    <path d="M350 270h618" stroke="#dbe7f4" stroke-width="8" stroke-linecap="round"/>
+    <text x="350" y="313" fill="#45658d" font-size="28" font-weight="600" letter-spacing="1">CARS YOU CAN TRUST</text>
+  </g>
+</svg>
